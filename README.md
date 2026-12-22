@@ -1,3 +1,8 @@
+# Log Analyzer
+
+[![CI](https://github.com/07enesavci/log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/07enesavci/log-analyzer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/github/license/07enesavci/log-analyzer)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/07enesavci/log-analyzer?sort=semver)](https://github.com/07enesavci/log-analyzer/releases)
 
 Log dosyalarını kurallara göre analiz eden ve gerçek zamanlı uyarı üreten, Go ile yazılmış ve Docker ile paketlenmiş bir web uygulaması.
 

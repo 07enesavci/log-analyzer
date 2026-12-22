@@ -1,0 +1,6 @@
+# Release ciktilari / ikililer
+/dist/
+*.exe
+# OS
+.DS_Store
+Thumbs.db
