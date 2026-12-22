@@ -200,7 +200,7 @@ func startTailing(tailer *tailer.Tailer, ruleManager *rules.Manager) {
 	}
 
 	fmt.Println("\nGerçek zamanlı izleme başlatıldı. Uyarılar aşağıda görüntülenecek.")
-	fmt.Println("Durdurmak için 'q' tuşuna basın.\n")
+	fmt.Println("Durdurmak için 'q' tuşuna basın.")
 	go func() {
 		for alert := range tailer.Alerts() {
 			fmt.Printf("\n[%s] %s - %s\n", alert.Severity, alert.Timestamp.Format("2006-01-02 15:04:05"), strings.Join(alert.MatchedRules, ", "))
